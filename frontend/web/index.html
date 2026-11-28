@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Ask what weighs on your mind, and receive the Bhagavad Gita verse that speaks to it.">
+<meta name="theme-color" content="#f6f0e4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16141d" media="(prefers-color-scheme: dark)">
+<title>Gita Guidance</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a href="#/" class="brand" aria-label="Gita Guidance, home">
+    <svg class="diya" viewBox="0 0 32 32" aria-hidden="true"><use href="#diya"/></svg>
+    <span>Gita Guidance</span>
+  </a>
+  <nav class="top-nav" aria-label="Main">
+    <a href="#/chapters">Browse</a>
+    <button type="button" class="link" id="open-settings" aria-haspopup="dialog">Settings</button>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- views are rendered here by app.js -->
+</main>
+
+<footer class="foot">
+  <p>Guidance drawn from the Bhagavad Gita. It is not a substitute for medical or professional help.
+    <a href="#/about">About</a></p>
+</footer>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog" class="settings">
+    <h2 id="settings-title">Settings</h2>
+    <label class="switch"><input type="checkbox" id="opt-translit"> <span>Show transliteration</span></label>
+    <label class="switch"><input type="checkbox" id="opt-translation"> <span>Show English translation of the verse</span></label>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label><input type="radio" name="theme" value="auto"> Follow my device</label>
+      <label><input type="radio" name="theme" value="light"> Light</label>
+      <label><input type="radio" name="theme" value="dark"> Dark</label>
+    </fieldset>
+    <fieldset>
+      <legend>Text size</legend>
+      <label><input type="radio" name="size" value="normal"> Normal</label>
+      <label><input type="radio" name="size" value="large"> Large</label>
+    </fieldset>
+    <button class="btn" value="close">Done</button>
+  </form>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="diya" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 5.5c2.4 2.8 2.8 5.4 0 8C13.2 10.9 13.6 8.3 16 5.5Z" fill="currentColor" fill-opacity=".28"/>
+    <path d="M5.5 17h21c-1 4.6-5.2 7.4-10.5 7.4S6.5 21.6 5.5 17Z"/>
+    <path d="M12 27h8"/>
+  </symbol>
+</svg>
+
+<noscript><p class="noscript">Gita Guidance needs JavaScript turned on.</p></noscript>
+<script src="app.js" type="module"></script>
+</body>
+</html>

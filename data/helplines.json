@@ -1,0 +1,28 @@
+{
+  "_note": "Shown when a question suggests crisis or self-harm. Stored locally so the app works offline. Verify numbers periodically; last reviewed 2026-11-28.",
+  "message": "It sounds like you are carrying something very heavy right now. You don't have to carry it alone. Please reach out to someone who can be with you in this, a trained listener, a doctor, or someone you trust. If you are in immediate danger, call your local emergency number now.",
+  "regions": [
+    {
+      "region": "India",
+      "lines": [
+        {"name": "Tele-MANAS (Government of India, 24×7, free)", "number": "14416", "alt": "1-800-891-4416"},
+        {"name": "Vandrevala Foundation (24×7)", "number": "+91 9999 666 555"},
+        {"name": "AASRA (24×7)", "number": "+91 98204 66726"},
+        {"name": "iCall (TISS, Mon–Sat)", "number": "+91 91529 87821"},
+        {"name": "Emergency", "number": "112"}
+      ]
+    },
+    {
+      "region": "United States",
+      "lines": [{"name": "988 Suicide & Crisis Lifeline", "number": "988"}]
+    },
+    {
+      "region": "United Kingdom & Ireland",
+      "lines": [{"name": "Samaritans", "number": "116 123"}]
+    },
+    {
+      "region": "Elsewhere",
+      "lines": [{"name": "Your local emergency number, or a trusted doctor, friend or family member", "number": ""}]
+    }
+  ]
+}

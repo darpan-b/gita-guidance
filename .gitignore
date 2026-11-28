@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project-local tooling
+.bootstrap/
+.python/
+.uv-cache/
+
+# Large / generated artifacts
+models/*
+!models/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.sqlite
+
+.pytest_cache/
+data/processed/*.npz
+frontend/prototype/

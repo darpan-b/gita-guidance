@@ -1,0 +1,886 @@
+{
+  "chapter": 1,
+  "status": "draft",
+  "verses": [
+    {
+      "ref": "1.1",
+      "speaker": "Dhritarashtra",
+      "weight": 1,
+      "translation": "Dhritarashtra said: On the field of dharma, at Kurukshetra, gathered together and eager to fight, what did my sons and the sons of Pandu do, O Sanjaya?",
+      "explanation": "The Gita opens with the blind king Dhritarashtra asking his minister Sanjaya, who has been granted divine sight, what is happening on the battlefield. His words 'my sons and the sons of Pandu' already reveal the divided loyalty at the heart of the war.",
+      "situation": "The blind king Dhritarashtra sat in his palace, anxious about the battle his own attachment and favouritism had helped bring about, and asked what was happening.",
+      "krishna_advice": "Krishna's later teaching speaks to this kind of partial, possessive love: act without the sense of 'mine' and without ego, and you will find peace (2.71).",
+      "advice_refs": [
+        "2.71"
+      ],
+      "for_you": "Dhritarashtra's fear came from favouring his own over what was right. When we divide people into 'mine' and 'theirs', we often create the very conflicts we later dread.",
+      "what_to_do": [
+        "Notice where you are treating 'your people' differently from others in a dispute.",
+        "Ask what would be fair, not just what favours your side.",
+        "Face what you fear instead of only asking others what is happening."
+      ],
+      "themes": [
+        "attachment-letting-go",
+        "fear-anxiety",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "I'm anxious about a conflict my family is in",
+        "I favour my own children over others",
+        "How do I stop taking sides unfairly?",
+        "I'm afraid of the consequences of my past choices"
+      ]
+    },
+    {
+      "ref": "1.2",
+      "speaker": "Sanjaya",
+      "weight": 1,
+      "translation": "Sanjaya said: Seeing the army of the Pandavas drawn up in battle array, King Duryodhana approached his teacher Drona and spoke these words.",
+      "explanation": "Sanjaya begins his account. Duryodhana, the eldest Kaurava, sees the Pandava army and immediately goes to his teacher Drona, a sign of his inner unease.",
+      "situation": "Duryodhana, the instigator of the war, saw the enemy lined up and, unsettled, hurried to his teacher.",
+      "krishna_advice": "Krishna later describes how a mind driven by desire and pride has no peace, and how one without peace cannot be happy (2.66).",
+      "advice_refs": [
+        "2.66"
+      ],
+      "for_you": "Even those who seem powerful are often anxious inside. Pride and aggression do not bring security; they bring a constant need for reassurance.",
+      "what_to_do": [
+        "Notice whether your need for reassurance comes from insecurity.",
+        "Ask whether the conflict you are in is truly worth fighting.",
+        "Seek peace inwardly before seeking support outwardly."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "ego-humility"
+      ],
+      "questions": [
+        "Why do powerful people feel insecure?",
+        "I keep seeking reassurance from others",
+        "I started a conflict and now I'm scared"
+      ]
+    },
+    {
+      "ref": "1.3",
+      "speaker": "Duryodhana",
+      "weight": 1,
+      "translation": "Behold, O teacher, this mighty army of the sons of Pandu, arrayed by the son of Drupada, your own gifted disciple.",
+      "explanation": "Duryodhana points out that the Pandava army is led by Dhrishtadyumna, son of Drupada and Drona's own student. There is a sting in his words: Drona trained the man who now leads the enemy.",
+      "situation": "Duryodhana, anxious, pointed out to Drona that his own student was commanding the opposing army.",
+      "krishna_advice": "Krishna later warns that anger and resentment cloud judgement and lead to ruin (2.63).",
+      "advice_refs": [
+        "2.63"
+      ],
+      "for_you": "When we are anxious, we often blame or needle others, even those on our own side. Resentment spreads easily and weakens us from within.",
+      "what_to_do": [
+        "Notice when anxiety is turning into blame.",
+        "Speak to colleagues and teammates with respect, even under pressure.",
+        "Address your own fear directly instead of passing it on."
+      ],
+      "themes": [
+        "anger",
+        "fear-anxiety",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "I blame others when I'm stressed",
+        "Why do I make sarcastic remarks under pressure?",
+        "My anxiety makes me lash out at my team"
+      ]
+    },
+    {
+      "ref": "1.4",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "Here are heroes, mighty archers equal in battle to Bhima and Arjuna: Yuyudhana, Virata, and Drupada, the great chariot-warrior.",
+      "explanation": "Duryodhana begins listing the great warriors of the Pandava army, comparing them to Bhima and Arjuna.",
+      "themes": []
+    },
+    {
+      "ref": "1.5",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "Dhrishtaketu, Chekitana, and the valiant king of Kashi; Purujit, Kuntibhoja, and Shaibya, the best of men.",
+      "explanation": "The list of Pandava warriors continues.",
+      "themes": []
+    },
+    {
+      "ref": "1.6",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "The mighty Yudhamanyu and the valiant Uttamaujas, the son of Subhadra, and the sons of Draupadi: all of them great chariot-warriors.",
+      "explanation": "Duryodhana completes his list of the Pandava heroes, including Abhimanyu (the son of Subhadra and Arjuna) and the sons of Draupadi.",
+      "themes": []
+    },
+    {
+      "ref": "1.7",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "Know also, O best of the twice-born, the distinguished leaders of our own army. I name them for your information.",
+      "explanation": "Duryodhana now turns to list the leaders on his own side.",
+      "themes": []
+    },
+    {
+      "ref": "1.8",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "Yourself, Bhishma, Karna, and Kripa, ever victorious in battle; Ashvatthama, Vikarna, and the son of Somadatta.",
+      "explanation": "Duryodhana names the chief warriors of the Kaurava army, beginning with Drona himself.",
+      "themes": []
+    },
+    {
+      "ref": "1.9",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "And many other heroes, ready to give their lives for my sake, armed with many kinds of weapons and all skilled in war.",
+      "explanation": "Duryodhana adds that many more warriors stand ready to die for him. His words are revealingly self-centred: 'for my sake'.",
+      "themes": []
+    },
+    {
+      "ref": "1.10",
+      "speaker": "Duryodhana",
+      "weight": 1,
+      "translation": "This army of ours, protected by Bhishma, is insufficient; but their army, protected by Bhima, is sufficient.",
+      "explanation": "This verse can be read two ways, because the word aparyaptam can mean 'insufficient' or 'unlimited'. Many read it as a sign of Duryodhana's anxiety: despite his larger army, he feels it is not enough.",
+      "situation": "Duryodhana had the larger army and the greatest warriors, yet he worried it would not be enough.",
+      "krishna_advice": "Krishna later teaches that contentment comes from within, from being satisfied in the self (2.55), not from having more.",
+      "advice_refs": [
+        "2.55"
+      ],
+      "for_you": "No amount of resources will feel like enough to an anxious mind. If you always feel you need more, the gap may be inside you rather than in your circumstances.",
+      "what_to_do": [
+        "List what you already have that supports you.",
+        "Notice when 'not enough' is a feeling rather than a fact.",
+        "Work on inner steadiness, not just on gathering more."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "desire-craving",
+        "self-doubt"
+      ],
+      "questions": [
+        "I never feel I have enough",
+        "Why do I feel insecure even when I'm ahead?",
+        "I'm always worried I'm not prepared enough",
+        "No matter what I have, I feel it's insufficient"
+      ]
+    },
+    {
+      "ref": "1.11",
+      "speaker": "Duryodhana",
+      "weight": 0,
+      "translation": "Therefore, all of you, standing firm in your positions at every entrance of the formations, protect Bhishma above all.",
+      "explanation": "Duryodhana orders his commanders to guard Bhishma, the commander of the Kaurava army.",
+      "themes": []
+    },
+    {
+      "ref": "1.12",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Then, to cheer Duryodhana, the mighty Bhishma, the eldest of the Kurus, his grandsire, roared like a lion and blew his conch.",
+      "explanation": "Bhishma sounds his conch to raise Duryodhana's spirits and signal the start of battle.",
+      "themes": []
+    },
+    {
+      "ref": "1.13",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Then conches, kettledrums, tabors, drums and horns suddenly blared forth, and the sound was tremendous.",
+      "explanation": "The whole Kaurava army joins in a deafening blast of conches and drums.",
+      "themes": []
+    },
+    {
+      "ref": "1.14",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Then Madhava (Krishna) and the son of Pandu (Arjuna), seated in their great chariot yoked to white horses, blew their divine conches.",
+      "explanation": "Krishna and Arjuna answer the Kaurava conches from their chariot drawn by white horses.",
+      "themes": []
+    },
+    {
+      "ref": "1.15",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Hrishikesha blew the Panchajanya, Arjuna the Devadatta, and Bhima, doer of mighty deeds, blew the great conch Paundra.",
+      "explanation": "Each Pandava hero has a named conch. Krishna blows Panchajanya, Arjuna Devadatta, and Bhima Paundra.",
+      "themes": []
+    },
+    {
+      "ref": "1.16",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "King Yudhishthira, the son of Kunti, blew the Anantavijaya; Nakula and Sahadeva blew the Sughosha and the Manipushpaka.",
+      "explanation": "The other Pandava brothers sound their conches.",
+      "themes": []
+    },
+    {
+      "ref": "1.17",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "The king of Kashi, the great archer; Shikhandi, the mighty chariot-warrior; Dhrishtadyumna, Virata, and the unconquered Satyaki;",
+      "explanation": "The list of warriors sounding their conches continues.",
+      "themes": []
+    },
+    {
+      "ref": "1.18",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Drupada and the sons of Draupadi, O lord of the earth, and the mighty-armed son of Subhadra: all blew their own conches, each in turn.",
+      "explanation": "All the Pandava warriors have now sounded their conches.",
+      "themes": []
+    },
+    {
+      "ref": "1.19",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "That tumultuous sound, echoing through heaven and earth, tore the hearts of Dhritarashtra's sons.",
+      "explanation": "The roar of the Pandava conches shakes the Kaurava side, a sign that, for all their numbers, their confidence is fragile.",
+      "themes": []
+    },
+    {
+      "ref": "1.20",
+      "speaker": "Sanjaya",
+      "weight": 1,
+      "translation": "Then, seeing the sons of Dhritarashtra drawn up in array, as the clash of weapons was about to begin, Arjuna, whose banner bore the monkey emblem, raised his bow and spoke these words to Hrishikesha, O lord of the earth.",
+      "explanation": "Arjuna is ready and confident at this point. He lifts his bow, about to begin, and turns to Krishna with a request.",
+      "situation": "Just before the battle began, Arjuna stood ready and confident, bow raised, and turned to Krishna.",
+      "krishna_advice": "When Arjuna's confidence later collapsed, Krishna called on him to cast off weakness of heart and stand up (2.3).",
+      "advice_refs": [
+        "2.3"
+      ],
+      "for_you": "Confidence can turn to doubt in a moment, as it did for Arjuna. Feeling ready and then suddenly shaken is not unusual; what matters is what you do next.",
+      "what_to_do": [
+        "Remember your preparation when sudden doubt arrives.",
+        "Turn to someone you trust before acting on the doubt.",
+        "Expect nerves at the threshold, and don't read them as a verdict."
+      ],
+      "themes": [
+        "courage",
+        "self-doubt"
+      ],
+      "questions": [
+        "I felt ready but suddenly lost my confidence",
+        "Why do I feel confident and then panic?",
+        "I'm about to start something big"
+      ]
+    },
+    {
+      "ref": "1.21",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "Arjuna said: O Achyuta, place my chariot between the two armies,",
+      "explanation": "Arjuna asks Krishna, acting as his charioteer, to drive the chariot into the space between the two armies. Verses 1.21 to 1.23 form one request.",
+      "situation": "Arjuna asked Krishna to drive his chariot into the open ground between the two armies so he could see who he would face.",
+      "krishna_advice": "Krishna did as Arjuna asked and placed the chariot where he could see everyone clearly (1.24–1.25).",
+      "advice_refs": [
+        "1.24",
+        "1.25"
+      ],
+      "for_you": "Wanting to see clearly what you are facing is wise. But be ready: looking closely may stir feelings you did not expect.",
+      "what_to_do": [
+        "Take a clear look at the situation before acting.",
+        "Be prepared for strong emotions when you face it directly.",
+        "Have someone steady beside you as you look."
+      ],
+      "themes": [
+        "courage",
+        "seeking-guidance"
+      ],
+      "questions": [
+        "I want to face my problem directly",
+        "How do I prepare to confront a difficult situation?",
+        "I need to see the whole picture before deciding"
+      ]
+    },
+    {
+      "ref": "1.22",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "so that I may look upon those who stand here eager for battle, and see with whom I must fight in this coming war.",
+      "explanation": "Arjuna continues his request: he wants to see the warriors he will have to fight.",
+      "themes": []
+    },
+    {
+      "ref": "1.23",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "I wish to see those who have gathered here to fight, wishing to please in battle the evil-minded son of Dhritarashtra.",
+      "explanation": "Arjuna wants to see those who have taken the side of Duryodhana, whom he calls evil-minded (durbuddhi).",
+      "themes": []
+    },
+    {
+      "ref": "1.24",
+      "speaker": "Sanjaya",
+      "weight": 0,
+      "translation": "Sanjaya said: Thus addressed by Gudakesha (Arjuna), O Bharata, Hrishikesha placed that finest of chariots between the two armies,",
+      "explanation": "Krishna does as Arjuna asks and drives the chariot into the middle of the battlefield.",
+      "themes": []
+    },
+    {
+      "ref": "1.25",
+      "speaker": "Sanjaya",
+      "weight": 1,
+      "translation": "in front of Bhishma, Drona and all the rulers of the earth, and said: 'O Partha, behold all these Kurus assembled here.'",
+      "explanation": "Krishna deliberately places the chariot before Bhishma and Drona, the two Arjuna loved most among the enemy, and tells him to look. These are Krishna's only words in chapter 1.",
+      "situation": "Krishna placed Arjuna's chariot directly in front of his grandsire and his teacher and said simply: look.",
+      "krishna_advice": "Krishna's only words here were 'behold these Kurus gathered together' (1.25), bringing Arjuna face to face with the truth of his situation.",
+      "advice_refs": [
+        "1.25"
+      ],
+      "for_you": "Sometimes the first step towards clarity is to look honestly at what you have been avoiding. It may hurt, but it is where real understanding begins.",
+      "what_to_do": [
+        "Name the situation you have been avoiding looking at.",
+        "Look at it honestly, with someone you trust if possible.",
+        "Let the feelings come without running from them."
+      ],
+      "themes": [
+        "courage",
+        "seeking-guidance",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "I've been avoiding facing the truth",
+        "How do I face something painful honestly?",
+        "I need to look at my situation clearly"
+      ]
+    },
+    {
+      "ref": "1.26",
+      "speaker": "Sanjaya",
+      "weight": 2,
+      "translation": "There Partha saw, standing in both armies, fathers and grandfathers, teachers, maternal uncles, brothers, sons, grandsons and friends,",
+      "explanation": "Looking across the field, Arjuna does not see 'the enemy'. He sees family, teachers and friends on both sides.",
+      "situation": "When Arjuna looked at the opposing army, he saw not enemies but his own family, teachers and friends.",
+      "krishna_advice": "Krishna later told him that he was grieving for what does not deserve grief (2.11), and that he must not waver from his duty (2.31).",
+      "advice_refs": [
+        "2.11",
+        "2.31"
+      ],
+      "for_you": "Conflicts become agonising when the other side is made of people you love. That pain is a sign of your humanity, not your weakness, but it should not stop you from seeing what is right.",
+      "what_to_do": [
+        "Acknowledge that you love the people on the other side of this.",
+        "Separate your love for them from the question of what is right.",
+        "Seek a resolution that respects both your love and your responsibility."
+      ],
+      "themes": [
+        "relationships-conflict",
+        "moral-dilemma",
+        "grief-loss"
+      ],
+      "questions": [
+        "I'm in a conflict with people I love",
+        "My own family is against me",
+        "How do I fight for what's right when it means opposing relatives?",
+        "My friends are on the other side of this dispute",
+        "The people I'm fighting are my own family"
+      ]
+    },
+    {
+      "ref": "1.27",
+      "speaker": "Sanjaya",
+      "weight": 1,
+      "translation": "fathers-in-law and companions in both armies. Seeing all these kinsmen standing arrayed, the son of Kunti was overcome with deep compassion and spoke in sorrow.",
+      "explanation": "Seeing his relatives on both sides, Arjuna is overwhelmed by compassion and begins to speak with great sadness.",
+      "situation": "Seeing all his kinsmen ready for battle, Arjuna was overwhelmed with pity and began to speak with grief.",
+      "krishna_advice": "Krishna would later tell Arjuna that his grief, though sincere, was clouding his judgement, and that the wise grieve neither for the living nor the dead (2.11).",
+      "advice_refs": [
+        "2.11"
+      ],
+      "for_you": "Compassion is a beautiful quality, but when it overwhelms us it can paralyse us. The aim is to keep the compassion while recovering a clear mind.",
+      "what_to_do": [
+        "Let yourself feel the compassion fully.",
+        "Then ask what action would truly help the people you care about.",
+        "Talk through your feelings with someone wise."
+      ],
+      "themes": [
+        "compassion-kindness",
+        "grief-loss",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "I feel too much pity for others",
+        "My compassion is overwhelming me",
+        "I'm sad that my family is divided"
+      ]
+    },
+    {
+      "ref": "1.28",
+      "speaker": "Arjuna",
+      "weight": 2,
+      "translation": "Arjuna said: O Krishna, seeing my own people arrayed here, eager to fight, my limbs give way and my mouth is parched.",
+      "explanation": "Arjuna begins to describe what is happening to his body: his limbs fail and his mouth goes dry. Verses 1.28 to 1.30 are one of the earliest descriptions in literature of an anxiety attack.",
+      "situation": "Facing his kinsmen across the battlefield, Arjuna felt his limbs go weak and his mouth go dry.",
+      "krishna_advice": "Krishna later taught that sensations of pleasure and pain come and go; they are impermanent, and one must endure them patiently (2.14).",
+      "advice_refs": [
+        "2.14"
+      ],
+      "for_you": "If your body is reacting with weakness, dryness or trembling, you are not alone. Arjuna, the greatest warrior of his time, felt the same. These sensations are intense, but they pass.",
+      "what_to_do": [
+        "Sit down and breathe slowly, making the out-breath longer than the in-breath.",
+        "Remind yourself that this feeling is temporary.",
+        "Talk to someone you trust, as Arjuna did."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "stress-pressure",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "My body goes weak when I'm anxious",
+        "I'm having a panic attack",
+        "My mouth goes dry and my legs feel weak before a big moment",
+        "I feel physically sick with anxiety",
+        "Anxiety is making me feel weak"
+      ]
+    },
+    {
+      "ref": "1.29",
+      "speaker": "Arjuna",
+      "weight": 2,
+      "translation": "My body trembles and my hair stands on end.",
+      "explanation": "Arjuna's distress continues: trembling and hair standing on end. (In the verse, these words continue directly from 1.28.)",
+      "situation": "Arjuna's whole body began to tremble as he faced the battle against his own people.",
+      "krishna_advice": "Krishna later taught that what comes and goes must be endured patiently (2.14), and that one unshaken by pleasure and pain is fit for freedom (2.15).",
+      "advice_refs": [
+        "2.14",
+        "2.15"
+      ],
+      "for_you": "Trembling with fear is a natural reaction to something that feels overwhelming. It does not mean you are weak; it means you care deeply about what is happening.",
+      "what_to_do": [
+        "Plant your feet on the ground and feel your weight.",
+        "Breathe slowly until the trembling eases.",
+        "Postpone any big decision until your body has calmed."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "stress-pressure"
+      ],
+      "questions": [
+        "I can't stop shaking",
+        "My body trembles with fear",
+        "I'm so nervous I'm shaking",
+        "What do I do when anxiety takes over my body?",
+        "I'm trembling before an important event"
+      ]
+    },
+    {
+      "ref": "1.30",
+      "speaker": "Arjuna",
+      "weight": 2,
+      "translation": "Gandiva slips from my hand, and my skin is burning. I cannot stand steady, and my mind seems to be reeling.",
+      "explanation": "Arjuna's famous bow, Gandiva, slips from his grasp. His skin burns, he cannot stand and his mind is spinning. His collapse is complete.",
+      "situation": "Arjuna's great bow slipped from his hand; he could not stand, and his mind was spinning.",
+      "krishna_advice": "Krishna later called on Arjuna to cast off this weakness of heart and rise (2.3), and taught that pleasure and pain come and go and should be endured (2.14).",
+      "advice_refs": [
+        "2.3",
+        "2.14"
+      ],
+      "for_you": "When your mind is spinning and you can't hold steady, it can feel like you are losing control completely. Arjuna went through this too, and it was the beginning of his clarity, not the end of his strength.",
+      "what_to_do": [
+        "Stop and sit down; don't try to push through a spinning mind.",
+        "Focus on one slow breath at a time.",
+        "When you are calmer, reach out to someone who can help you think clearly."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "stress-pressure",
+        "confusion-indecision"
+      ],
+      "questions": [
+        "My mind is spinning and I can't think",
+        "I feel like I'm losing control",
+        "I can't function because of anxiety",
+        "I'm completely overwhelmed",
+        "I feel dizzy with stress"
+      ]
+    },
+    {
+      "ref": "1.31",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "I see ill omens, O Keshava, and I see no good in killing my own kinsmen in battle.",
+      "explanation": "In his distress, Arjuna sees only bad omens and can find no good in fighting his kinsmen.",
+      "situation": "Overwhelmed, Arjuna saw only bad signs everywhere and could see no good in what lay ahead.",
+      "krishna_advice": "Krishna would later tell Arjuna that his grief was clouding his vision and that he was grieving for what does not deserve grief (2.11).",
+      "advice_refs": [
+        "2.11"
+      ],
+      "for_you": "When we are anxious, everything looks like a bad sign. That is the anxiety speaking, not necessarily the truth.",
+      "what_to_do": [
+        "Notice when your mind is seeing only bad omens.",
+        "Ask: is this evidence, or is this fear?",
+        "Wait until you are calmer to judge the situation."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "confusion-indecision"
+      ],
+      "questions": [
+        "Everything feels like a bad sign",
+        "I can only see negatives",
+        "I have a bad feeling about the future",
+        "Why do I see only the worst outcomes?"
+      ]
+    },
+    {
+      "ref": "1.32",
+      "speaker": "Arjuna",
+      "weight": 2,
+      "translation": "I do not desire victory, O Krishna, nor kingdom, nor pleasures. What use is a kingdom to us, O Govinda, or enjoyments, or even life itself?",
+      "explanation": "Arjuna loses interest in everything he once wanted: victory, power and pleasure. Even life seems pointless to him in this moment.",
+      "situation": "Arjuna lost all desire for what he had been fighting for. Victory, kingdom, pleasure, even life seemed meaningless.",
+      "krishna_advice": "Krishna later taught him that the self is eternal (2.20), that he should act without attachment to results (2.47), and that this brings peace (2.71).",
+      "advice_refs": [
+        "2.20",
+        "2.47",
+        "2.71"
+      ],
+      "for_you": "There may be times when nothing seems worth wanting, and even life feels pointless. This is a sign of how deeply you are hurting, not of how things truly are. If this feeling is strong, please reach out to someone today.",
+      "what_to_do": [
+        "Tell someone you trust how empty you are feeling.",
+        "If you feel life itself is pointless, contact a helpline or a doctor today.",
+        "Don't decide anything about your future while you feel this way."
+      ],
+      "themes": [
+        "purpose-meaning",
+        "grief-loss",
+        "desire-craving"
+      ],
+      "questions": [
+        "Nothing seems worth it anymore",
+        "I've lost interest in everything",
+        "I don't want anything in life",
+        "What's the point of success?",
+        "I feel empty and don't care about anything"
+      ]
+    },
+    {
+      "ref": "1.33",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "Those for whose sake we desire kingdom, enjoyments and pleasures stand here in battle, having staked their lives and wealth.",
+      "explanation": "Arjuna points out the cruel irony: the very people for whom one wants a kingdom and its pleasures are the ones standing ready to die in this battle.",
+      "situation": "Arjuna realised that the people he wanted to share his success with were the very people he would have to fight.",
+      "krishna_advice": "Krishna later taught that one should act from duty, without attachment to results, and treat gain and loss alike (2.38).",
+      "advice_refs": [
+        "2.38"
+      ],
+      "for_you": "Success feels hollow if it costs the people you wanted to share it with. That is worth noticing. But the answer is not always to walk away; it may be to act from a different motive.",
+      "what_to_do": [
+        "Ask who you are really doing this for.",
+        "Consider whether your success needs to come at others' expense.",
+        "Look for a way forward that honours both your goals and your relationships."
+      ],
+      "themes": [
+        "relationships-conflict",
+        "purpose-meaning",
+        "moral-dilemma"
+      ],
+      "questions": [
+        "What's the point of success if I lose my family?",
+        "I'm fighting the very people I wanted to share my success with",
+        "Is winning worth losing relationships?"
+      ]
+    },
+    {
+      "ref": "1.34",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "Teachers, fathers, sons and grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other kinsmen.",
+      "explanation": "Arjuna lists the relatives he sees in the opposing army.",
+      "themes": []
+    },
+    {
+      "ref": "1.35",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "sensitive": true,
+      "translation": "I do not wish to kill them, O Madhusudana, even if they kill me; not even for sovereignty over the three worlds, let alone for this earth.",
+      "explanation": "Arjuna declares he would rather be killed than kill his kinsmen, even for rule over the three worlds.",
+      "situation": "Arjuna declared that he would rather be killed than fight his own kinsmen, whatever the prize.",
+      "krishna_advice": "Krishna answered that he was grieving for what does not deserve grief (2.11) and urged him not to waver from his duty (2.31).",
+      "advice_refs": [
+        "2.11",
+        "2.31"
+      ],
+      "for_you": "There are moments when giving up everything seems better than facing a painful conflict. Krishna's teaching invites you to look again: is giving up really the noble choice, or a way of avoiding a hard but necessary one?",
+      "what_to_do": [
+        "Ask whether giving in would truly bring peace or only delay it.",
+        "Separate your love for people from the question of what is fair.",
+        "Seek wise counsel before making a decision that costs you everything."
+      ],
+      "themes": [
+        "relationships-conflict",
+        "moral-dilemma"
+      ],
+      "questions": [
+        "I'd rather give up everything than fight my family",
+        "Should I give up my rights to keep the peace?",
+        "I don't want to fight even if I lose everything"
+      ]
+    },
+    {
+      "ref": "1.36",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "What joy could we have, O Janardana, by killing the sons of Dhritarashtra? Sin alone would come upon us by slaying these aggressors.",
+      "explanation": "Arjuna argues that no happiness could come from killing his cousins; even though they are aggressors (atatayinah), killing them would bring only sin.",
+      "situation": "Arjuna argued that no happiness could come from fighting his cousins, even though they were the aggressors.",
+      "krishna_advice": "Krishna later told him that it is a sin to abandon a righteous duty (2.33), and that acting with an even mind frees one from sin (2.38).",
+      "advice_refs": [
+        "2.33",
+        "2.38"
+      ],
+      "for_you": "Even when someone has wronged you, standing up to them can feel wrong. But not standing up for what is right also has consequences.",
+      "what_to_do": [
+        "Distinguish between revenge and standing up for what is right.",
+        "Ask what would happen if you did nothing.",
+        "Act from duty and fairness, not from anger."
+      ],
+      "themes": [
+        "moral-dilemma",
+        "guilt-regret",
+        "relationships-conflict"
+      ],
+      "questions": [
+        "Is it wrong to stand up to someone who wronged me?",
+        "Would fighting back make me as bad as them?",
+        "I feel guilty about confronting my relatives"
+      ]
+    },
+    {
+      "ref": "1.37",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "Therefore we should not kill the sons of Dhritarashtra, our own kinsmen. How could we be happy, O Madhava, after killing our own people?",
+      "explanation": "Arjuna concludes that killing his kinsmen could never lead to happiness.",
+      "situation": "Arjuna concluded that harming his own family could never bring him happiness.",
+      "krishna_advice": "Krishna later told him that happiness comes from peace, and peace from a steady, disciplined mind (2.66).",
+      "advice_refs": [
+        "2.66"
+      ],
+      "for_you": "Happiness that comes at the cost of loved ones feels impossible. Krishna's teaching suggests that real happiness comes not from outcomes but from inner peace, and that changes how we approach hard choices.",
+      "what_to_do": [
+        "Ask what would bring you genuine peace, not just relief.",
+        "Don't let the fear of unhappiness decide for you.",
+        "Seek clarity before choosing a path."
+      ],
+      "themes": [
+        "relationships-conflict",
+        "moral-dilemma",
+        "purpose-meaning"
+      ],
+      "questions": [
+        "How can I be happy if I hurt my family?",
+        "Will I ever be happy after this conflict?",
+        "Can I find happiness after a family dispute?"
+      ]
+    },
+    {
+      "ref": "1.38",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "Even if they, their minds overpowered by greed, see no wrong in destroying the family and no sin in betraying friends,",
+      "explanation": "Arjuna acknowledges that his opponents, blinded by greed, see nothing wrong in what they are doing. Verses 1.38 and 1.39 are one sentence.",
+      "situation": "Arjuna recognised that his opponents were blinded by greed and saw no wrong in destroying their own family.",
+      "krishna_advice": "Krishna later explained how desire leads to anger, delusion and loss of reason (2.62–2.63).",
+      "advice_refs": [
+        "2.62",
+        "2.63"
+      ],
+      "for_you": "When others act from greed, it is tempting either to sink to their level or to give up entirely. Understanding how greed blinds people can help you respond with clarity instead.",
+      "what_to_do": [
+        "Recognise when someone is acting from greed rather than reason.",
+        "Refuse to let their blindness become yours.",
+        "Respond with clarity, not with matching greed or anger."
+      ],
+      "themes": [
+        "desire-craving",
+        "relationships-conflict",
+        "moral-dilemma"
+      ],
+      "questions": [
+        "My relatives are blinded by greed",
+        "How do I deal with greedy family members?",
+        "They don't see anything wrong in what they're doing"
+      ]
+    },
+    {
+      "ref": "1.39",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "why should we, who clearly see the evil in destroying a family, not turn away from this sin, O Janardana?",
+      "explanation": "Arjuna argues that since he can see the wrong clearly, he should turn away from it, even if his opponents cannot.",
+      "situation": "Arjuna argued that because he could see the wrong clearly, he should be the one to step back.",
+      "krishna_advice": "Krishna later told him that his reasoning was coming from grief, even though it sounded wise (2.11).",
+      "advice_refs": [
+        "2.11"
+      ],
+      "for_you": "Sometimes we convince ourselves that stepping back is the moral choice, when it is really a way to avoid a painful duty. It helps to check whether your reasoning comes from clarity or from fear.",
+      "what_to_do": [
+        "Examine whether your reasoning comes from wisdom or from pain.",
+        "Ask someone you trust to challenge your argument.",
+        "Consider the cost of stepping back as well as of stepping forward."
+      ],
+      "themes": [
+        "moral-dilemma",
+        "confusion-indecision"
+      ],
+      "questions": [
+        "Should I be the bigger person and step back?",
+        "Am I justifying avoiding a hard decision?",
+        "Is walking away the moral choice?"
+      ]
+    },
+    {
+      "ref": "1.40",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "translation": "When a family is destroyed, its age-old traditions perish; and when tradition is lost, lawlessness overtakes the whole family.",
+      "explanation": "Arjuna fears that war will destroy families and with them the traditions (kula-dharma) that hold society together. This is his argument, which Krishna does not accept as a reason to abandon his duty.",
+      "situation": "Arjuna feared that the war would destroy families and the traditions that held them together.",
+      "krishna_advice": "Krishna replied that this faintness of heart was unworthy and must be cast off (2.2–2.3).",
+      "advice_refs": [
+        "2.2",
+        "2.3"
+      ],
+      "for_you": "Fear of what a conflict might break can be real. But fear can also inflate the consequences. Seeing things clearly helps you weigh what is truly at stake.",
+      "what_to_do": [
+        "List the actual, likely consequences, not just the worst ones.",
+        "Separate genuine concern from fear-driven imagination.",
+        "Consult others before acting on catastrophic predictions."
+      ],
+      "themes": [
+        "fear-anxiety",
+        "relationships-conflict",
+        "duty-responsibility"
+      ],
+      "questions": [
+        "I'm afraid this conflict will break my family apart",
+        "Will our family traditions be lost?",
+        "I fear the long-term damage of this fight"
+      ]
+    },
+    {
+      "ref": "1.41",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "When lawlessness prevails, O Krishna, the women of the family are led astray; and when women are led astray, O descendant of Vrishni, the social order becomes confused.",
+      "explanation": "Arjuna continues his chain of fears about the collapse of family and social order (varna-sankara), expressed in the social ideas of his time. Krishna does not accept this line of reasoning as a ground for abandoning his duty (2.2–2.3).",
+      "themes": []
+    },
+    {
+      "ref": "1.42",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "This confusion leads the family and its destroyers to hell, for the ancestors fall, deprived of the offerings of food and water.",
+      "explanation": "Arjuna fears that the breakdown of family rites would harm even the ancestors, who depend on ritual offerings in the belief of his time.",
+      "themes": []
+    },
+    {
+      "ref": "1.43",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "By these wrongs of those who destroy families and cause confusion of the social order, the timeless duties of community and family are destroyed.",
+      "explanation": "Arjuna concludes his argument about the destruction of family and social duties.",
+      "themes": []
+    },
+    {
+      "ref": "1.44",
+      "speaker": "Arjuna",
+      "weight": 0,
+      "translation": "We have heard, O Janardana, that those whose family traditions are destroyed dwell in hell for an indefinite time.",
+      "explanation": "Arjuna cites what he has heard from tradition about the fate of those whose family duties are destroyed.",
+      "themes": []
+    },
+    {
+      "ref": "1.45",
+      "speaker": "Arjuna",
+      "weight": 2,
+      "translation": "Alas, how strange that we have resolved to commit a great sin, ready to kill our own kinsmen out of greed for the pleasures of a kingdom!",
+      "explanation": "Arjuna is filled with remorse, seeing the war as a great sin driven by greed for power.",
+      "situation": "Arjuna was filled with guilt, feeling that he was about to commit a great wrong out of greed.",
+      "krishna_advice": "Krishna later taught that one who acts with an even mind, treating gain and loss alike, incurs no sin (2.38).",
+      "advice_refs": [
+        "2.38"
+      ],
+      "for_you": "Guilt can be a sign of a healthy conscience, but it can also be overwhelming and misleading. The question is whether your motive is greed, or duty and fairness.",
+      "what_to_do": [
+        "Look honestly at your motives: is this greed or duty?",
+        "If it is greed, change your course.",
+        "If it is duty, act with a calm and even mind."
+      ],
+      "themes": [
+        "guilt-regret",
+        "moral-dilemma",
+        "desire-craving"
+      ],
+      "questions": [
+        "I feel guilty about what I'm about to do",
+        "Am I doing this out of greed?",
+        "My conscience is troubling me",
+        "I feel like I'm about to do something wrong",
+        "I'm ashamed of my own ambition"
+      ]
+    },
+    {
+      "ref": "1.46",
+      "speaker": "Arjuna",
+      "weight": 1,
+      "sensitive": true,
+      "translation": "It would be better for me if the sons of Dhritarashtra, weapons in hand, were to kill me in battle, unresisting and unarmed.",
+      "explanation": "In the depth of his despair, Arjuna says he would rather be killed without resisting than fight. This is the low point from which Krishna's teaching will lift him.",
+      "situation": "In his despair, Arjuna said he would rather be killed without resisting than fight his own kin.",
+      "krishna_advice": "Krishna rejected this despair, calling it weakness of heart unworthy of Arjuna, and urged him to rise (2.2–2.3).",
+      "advice_refs": [
+        "2.2",
+        "2.3"
+      ],
+      "for_you": "If you feel it would be better not to exist than to face what is in front of you, please reach out for help right now. Arjuna felt this too, and with help he found his way through.",
+      "what_to_do": [
+        "Contact a helpline or someone you trust right now.",
+        "Tell them honestly how you are feeling.",
+        "Do not face this alone."
+      ],
+      "themes": [
+        "grief-loss",
+        "self-doubt"
+      ],
+      "questions": [
+        "I'd rather not fight back",
+        "I feel like giving up completely",
+        "I don't want to defend myself anymore"
+      ]
+    },
+    {
+      "ref": "1.47",
+      "speaker": "Sanjaya",
+      "weight": 2,
+      "translation": "Sanjaya said: Having spoken thus on the battlefield, Arjuna cast aside his bow and arrows and sank down on the seat of the chariot, his mind overwhelmed with grief.",
+      "explanation": "Chapter 1 ends with Arjuna's complete collapse. He throws down his weapons and sits down, overwhelmed with grief. It is from this low point that the teaching of the Gita begins.",
+      "situation": "Arjuna threw down his bow and arrows and sank down in his chariot, overwhelmed with grief.",
+      "krishna_advice": "Krishna responded by calling on Arjuna to cast off this weakness of heart and stand up (2.3), and then began teaching him (2.11).",
+      "advice_refs": [
+        "2.3",
+        "2.11"
+      ],
+      "for_you": "Sometimes you simply collapse under the weight of it all. That moment, as painful as it is, can be the beginning of something new. Everything Arjuna came to understand began from exactly this point.",
+      "what_to_do": [
+        "Allow yourself to rest without guilt.",
+        "Reach out to someone you trust and tell them how you feel.",
+        "When you are ready, take one small step forward."
+      ],
+      "themes": [
+        "grief-loss",
+        "self-doubt",
+        "failure-setback",
+        "seeking-guidance"
+      ],
+      "questions": [
+        "I've completely given up",
+        "I feel defeated and can't go on",
+        "I just want to sit down and stop",
+        "I've collapsed under the pressure",
+        "I've thrown in the towel"
+      ]
+    }
+  ]
+}

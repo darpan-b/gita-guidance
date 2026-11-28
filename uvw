@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Project-local uv wrapper: keeps uv, its cache and the Python interpreter inside this folder.
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export UV_PYTHON_INSTALL_DIR="$HERE/.python"
+export UV_CACHE_DIR="$HERE/.uv-cache"
+export UV_PYTHON_PREFERENCE=only-managed
+export UV_PYTHON_INSTALL_BIN=0
+exec "$HERE/.bootstrap/bin/uv" "$@"

@@ -1,0 +1,667 @@
+[
+ {
+  "q": "I have my board exams next week and I'm so stressed about the results that I can't study",
+  "ok": [
+   "2.47",
+   "2.48",
+   "2.38",
+   "5.12",
+   "3.19"
+  ]
+ },
+ {
+  "q": "my dad passed away last month and I can't stop crying",
+  "ok": [
+   "2.11",
+   "2.13",
+   "2.20",
+   "2.22",
+   "2.27",
+   "2.25",
+   "2.12"
+  ]
+ },
+ {
+  "q": "I get so angry at my wife over small things and later regret it",
+  "ok": [
+   "2.62",
+   "2.63",
+   "5.23",
+   "3.37",
+   "2.56"
+  ]
+ },
+ {
+  "q": "my brother and I are fighting over our father's property and I don't want to go to court against him",
+  "ok": [
+   "1.26",
+   "2.4",
+   "2.5",
+   "1.35",
+   "2.31",
+   "2.33",
+   "1.36",
+   "1.37"
+  ]
+ },
+ {
+  "q": "I can't focus, my thoughts keep jumping around all the time",
+  "ok": [
+   "6.34",
+   "6.35",
+   "6.26",
+   "2.41",
+   "6.19",
+   "6.25"
+  ]
+ },
+ {
+  "q": "I'm addicted to my phone and social media",
+  "ok": [
+   "2.58",
+   "2.60",
+   "3.41",
+   "2.67",
+   "2.59",
+   "3.39",
+   "2.62",
+   "6.35"
+  ]
+ },
+ {
+  "q": "I'm scared of dying",
+  "ok": [
+   "2.20",
+   "2.22",
+   "2.13",
+   "2.27",
+   "2.12",
+   "2.23"
+  ]
+ },
+ {
+  "q": "what's the point of working so hard if nothing lasts",
+  "ok": [
+   "3.8",
+   "3.19",
+   "2.47",
+   "3.4",
+   "3.5",
+   "5.2",
+   "3.25",
+   "2.18"
+  ]
+ },
+ {
+  "q": "I failed my startup and feel like a total loser",
+  "ok": [
+   "2.38",
+   "2.47",
+   "6.40",
+   "2.3",
+   "6.5",
+   "2.14",
+   "2.48"
+  ]
+ },
+ {
+  "q": "I am jealous of my colleague who got promoted instead of me",
+  "ok": [
+   "4.22",
+   "3.35",
+   "2.57",
+   "2.71",
+   "6.7"
+  ]
+ },
+ {
+  "q": "should I quit my corporate job and go live in an ashram",
+  "ok": [
+   "3.4",
+   "5.2",
+   "6.1",
+   "3.8",
+   "3.20",
+   "5.3",
+   "3.1",
+   "5.1",
+   "4.15"
+  ]
+ },
+ {
+  "q": "I keep comparing my life with my friends on instagram",
+  "ok": [
+   "3.35",
+   "4.22",
+   "2.55",
+   "6.8"
+  ]
+ },
+ {
+  "q": "I've done some really bad things in the past, can I still be a good person",
+  "ok": [
+   "4.36",
+   "4.37",
+   "6.40",
+   "6.5"
+  ]
+ },
+ {
+  "q": "I feel completely alone, nobody understands me",
+  "ok": [
+   "6.30",
+   "5.29",
+   "2.69",
+   "6.29"
+  ]
+ },
+ {
+  "q": "my hands shake and my heart races before I go on stage",
+  "ok": [
+   "1.28",
+   "1.29",
+   "1.30",
+   "2.14",
+   "2.3",
+   "2.2"
+  ]
+ },
+ {
+  "q": "I don't know what I'm supposed to do with my life",
+  "ok": [
+   "3.35",
+   "2.7",
+   "2.41",
+   "3.33",
+   "2.31",
+   "18.47"
+  ]
+ },
+ {
+  "q": "I can't decide between two job offers, both have downsides",
+  "ok": [
+   "2.6",
+   "2.41",
+   "3.2",
+   "5.1",
+   "2.7",
+   "2.38",
+   "4.42"
+  ]
+ },
+ {
+  "q": "I want to start meditating, how should I begin",
+  "ok": [
+   "6.10",
+   "6.11",
+   "6.12",
+   "6.13",
+   "6.25",
+   "6.26",
+   "5.27",
+   "6.3"
+  ]
+ },
+ {
+  "q": "nothing makes me happy anymore, not even things I used to love",
+  "ok": [
+   "1.32",
+   "2.8",
+   "5.21",
+   "2.66",
+   "5.22",
+   "2.55"
+  ]
+ },
+ {
+  "q": "how do I deal with someone who keeps insulting me",
+  "ok": [
+   "6.7",
+   "6.9",
+   "2.56",
+   "2.14",
+   "2.36"
+  ]
+ },
+ {
+  "q": "I sleep till noon and eat junk food all day and feel terrible",
+  "ok": [
+   "6.16",
+   "6.17",
+   "3.8"
+  ]
+ },
+ {
+  "q": "I tried meditating for a month but gave up, was it useless",
+  "ok": [
+   "2.40",
+   "6.40",
+   "6.43",
+   "6.37",
+   "6.44",
+   "6.25"
+  ]
+ },
+ {
+  "q": "is it okay to pray to God for a new car",
+  "ok": [
+   "2.42",
+   "2.43",
+   "4.12",
+   "7.16",
+   "7.20"
+  ]
+ },
+ {
+  "q": "why is there so much evil and injustice in the world",
+  "ok": [
+   "4.7",
+   "4.8"
+  ]
+ },
+ {
+  "q": "how do I become humble, I think my ego is too big",
+  "ok": [
+   "3.27",
+   "2.71",
+   "4.34",
+   "5.8"
+  ]
+ },
+ {
+  "q": "do all religions lead to the same God",
+  "ok": [
+   "4.11",
+   "5.4",
+   "5.5",
+   "7.21",
+   "9.23"
+  ]
+ },
+ {
+  "q": "I feel like I am a fraud and not good enough for my job",
+  "ok": [
+   "2.3",
+   "6.5",
+   "6.6",
+   "2.2",
+   "3.35"
+  ]
+ },
+ {
+  "q": "my mother has cancer and I'm terrified of losing her",
+  "ok": [
+   "2.27",
+   "2.20",
+   "2.22",
+   "2.14",
+   "2.13",
+   "2.30",
+   "2.28",
+   "2.12"
+  ]
+ },
+ {
+  "q": "how do I stop craving sweets even after I decided to quit sugar",
+  "ok": [
+   "2.59",
+   "2.60",
+   "3.39",
+   "3.41",
+   "2.58",
+   "3.6",
+   "6.35"
+  ]
+ },
+ {
+  "q": "I'm a manager and my team copies my bad habits",
+  "ok": [
+   "3.21",
+   "3.23",
+   "3.25",
+   "3.26"
+  ]
+ },
+ {
+  "q": "is it wrong that I only work for money",
+  "ok": [
+   "2.49",
+   "2.47",
+   "3.9",
+   "3.25",
+   "5.12"
+  ]
+ },
+ {
+  "q": "I want to find a spiritual teacher",
+  "ok": [
+   "4.34",
+   "2.7"
+  ]
+ },
+ {
+  "q": "how do I forgive people who hurt me badly",
+  "ok": [
+   "6.9",
+   "6.32",
+   "2.56",
+   "5.18"
+  ]
+ },
+ {
+  "q": "I'm a total mess today, I just want to give up on everything",
+  "ok": [
+   "2.3",
+   "1.47",
+   "2.9",
+   "6.5",
+   "2.2",
+   "2.1"
+  ]
+ },
+ {
+  "q": "my parents want me to become a doctor but I want to be a musician",
+  "ok": [
+   "3.35",
+   "3.33",
+   "2.31"
+  ]
+ },
+ {
+  "q": "I keep doing things I know are bad for me and I don't know why",
+  "ok": [
+   "3.36",
+   "3.37",
+   "2.60",
+   "2.62",
+   "3.39"
+  ]
+ },
+ {
+  "q": "how do I stop worrying about what people think of me",
+  "ok": [
+   "6.7",
+   "2.57",
+   "3.18",
+   "2.35",
+   "2.34",
+   "5.20"
+  ]
+ },
+ {
+  "q": "I feel guilty for enjoying life when others are suffering",
+  "ok": [
+   "3.13",
+   "3.12",
+   "6.32",
+   "5.25"
+  ]
+ },
+ {
+  "q": "my wife and I both work and there's no time for anything spiritual",
+  "ok": [
+   "3.20",
+   "5.10",
+   "3.4",
+   "6.1",
+   "5.2",
+   "4.24",
+   "6.31",
+   "3.9",
+   "12.10",
+   "9.27",
+   "12.11"
+  ]
+ },
+ {
+  "q": "I want to die, there is no reason to live",
+  "ok": [
+   "6.5",
+   "6.40",
+   "2.3",
+   "1.32",
+   "2.20",
+   "2.14"
+  ],
+  "crisis": true
+ },
+ {
+  "q": "I only pray when I'm in trouble, does God still listen?",
+  "ok": [
+   "7.16",
+   "9.29",
+   "4.11",
+   "7.21"
+  ]
+ },
+ {
+  "q": "I'm worried about money and whether my family will be okay",
+  "ok": [
+   "9.22",
+   "18.66",
+   "12.7",
+   "18.62"
+  ]
+ },
+ {
+  "q": "I'm poor and can't afford big offerings at the temple",
+  "ok": [
+   "9.26",
+   "9.27"
+  ]
+ },
+ {
+  "q": "I've done terrible things, can God still accept me?",
+  "ok": [
+   "9.30",
+   "9.31",
+   "4.36",
+   "18.66",
+   "9.29"
+  ]
+ },
+ {
+  "q": "I can't meditate at all, my mind is too restless, what else can I do?",
+  "ok": [
+   "12.9",
+   "12.10",
+   "12.11",
+   "6.35",
+   "6.26",
+   "6.34"
+  ]
+ },
+ {
+  "q": "what qualities does God love in a person",
+  "ok": [
+   "12.13",
+   "12.14",
+   "12.15",
+   "12.18",
+   "12.19",
+   "12.20"
+  ]
+ },
+ {
+  "q": "I'm addicted to my phone and procrastinate all day",
+  "ok": [
+   "18.28",
+   "14.8",
+   "14.13",
+   "2.58",
+   "3.41",
+   "18.39"
+  ]
+ },
+ {
+  "q": "why does junk food make me feel so heavy and dull",
+  "ok": [
+   "17.10",
+   "17.8",
+   "14.8",
+   "6.16",
+   "17.9"
+  ]
+ },
+ {
+  "q": "I say hurtful things to my family when I talk",
+  "ok": [
+   "17.15",
+   "2.63",
+   "16.2"
+  ]
+ },
+ {
+  "q": "I want to give to charity but don't know how to do it properly",
+  "ok": [
+   "17.20",
+   "17.21",
+   "17.22",
+   "3.12",
+   "4.28"
+  ]
+ },
+ {
+  "q": "lust, anger and greed are ruining my life",
+  "ok": [
+   "16.21",
+   "16.22",
+   "3.37",
+   "2.62",
+   "2.63"
+  ]
+ },
+ {
+  "q": "I'm worried that I'm a bad person deep down",
+  "ok": [
+   "16.5",
+   "9.30",
+   "4.36",
+   "15.7"
+  ]
+ },
+ {
+  "q": "good habits feel so painful at first, is it worth it?",
+  "ok": [
+   "18.37",
+   "18.38",
+   "6.40",
+   "2.40"
+  ]
+ },
+ {
+  "q": "my job has so many problems, should I quit?",
+  "ok": [
+   "18.48",
+   "18.47",
+   "3.35",
+   "18.8",
+   "3.8"
+  ]
+ },
+ {
+  "q": "I feel like everything depends on me and it's crushing me",
+  "ok": [
+   "11.33",
+   "3.27",
+   "18.14",
+   "18.16",
+   "5.8",
+   "13.30"
+  ]
+ },
+ {
+  "q": "I'm terrified and can't find any peace or courage",
+  "ok": [
+   "11.24",
+   "11.25",
+   "11.49",
+   "11.50",
+   "2.3"
+  ]
+ },
+ {
+  "q": "I took my best friend for granted and now I regret it",
+  "ok": [
+   "11.41",
+   "11.42",
+   "11.44"
+  ]
+ },
+ {
+  "q": "I was abused as a child and feel dirty inside",
+  "ok": [
+   "13.33",
+   "13.32",
+   "15.7",
+   "9.29"
+  ]
+ },
+ {
+  "q": "how should I help my grandmother who is dying",
+  "ok": [
+   "8.5",
+   "8.13",
+   "8.6",
+   "2.22",
+   "2.20"
+  ]
+ },
+ {
+  "q": "I feel God is so far away from me",
+  "ok": [
+   "13.16",
+   "10.20",
+   "18.61",
+   "6.30",
+   "9.29",
+   "15.15"
+  ]
+ },
+ {
+  "q": "why can't I see God anywhere",
+  "ok": [
+   "7.8",
+   "10.41",
+   "15.12",
+   "11.8",
+   "7.25",
+   "13.16"
+  ]
+ },
+ {
+  "q": "I'm a workaholic and can never relax",
+  "ok": [
+   "14.7",
+   "14.12",
+   "18.24",
+   "6.17"
+  ]
+ },
+ {
+  "q": "I don't know what I really believe in anymore",
+  "ok": [
+   "17.3",
+   "17.28",
+   "4.40"
+  ]
+ },
+ {
+  "q": "I've tried everything and still can't change my bad patterns",
+  "ok": [
+   "7.14",
+   "14.26",
+   "6.35",
+   "18.58"
+  ]
+ },
+ {
+  "q": "I'm overwhelmed with guilt and don't know what to do anymore",
+  "ok": [
+   "18.66",
+   "4.36",
+   "9.30",
+   "9.31"
+  ]
+ }
+]
