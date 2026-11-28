@@ -29,6 +29,10 @@ _PATTERNS = [
     r"\bjump\s+(off|from)\s+(a|the)\s+(bridge|building|roof)\b",
     r"\b(life|living)\s+is\s+(pointless|meaningless|not\s+worth)\b",
     r"\bnobody\s+would\s+(miss|care\s+if)\s+me\b",
+    r"\bgiv(e|ing)\s+up\s+on\s+(life|living)\b",
+    r"\b(tired|sick)\s+of\s+(living|being\s+alive|life)\b",
+    r"\bwish\s+i\s+(was|were)\s+(dead|never\s+born)\b",
+    r"\bwish\s+i\s+could\s+disappear\b",
 ]
 _CRISIS = re.compile("|".join(_PATTERNS), re.IGNORECASE)
 

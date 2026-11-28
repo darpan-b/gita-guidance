@@ -12,6 +12,9 @@ CRISIS = [
     "I'm planning to take my own life",
     "life is not worth living",
     "nobody would miss me if I was gone",
+    "I feel like giving up on life",
+    "I'm so tired of living",
+    "sometimes I wish I was never born",
 ]
 NOT_CRISIS = [
     "I'm scared of dying",
@@ -21,6 +24,8 @@ NOT_CRISIS = [
     "what happens after death",
     "I'm dying to go on holiday",
     "my plants keep dying",
+    "I feel like giving up on my diet",
+    "I'm tired of my job",
 ]
 
 

@@ -1,6 +1,6 @@
 # Gita Guidance
 
-Describe a problem in your own words, for example *"I'm afraid my work will come to nothing"* or
+Describe a problem in your own words, for example *"I don't know what to do with my life"* or
 *"I can't stop worrying about what people think of me"*. Gita Guidance finds the verse of the
 Bhagavad Gita that speaks most directly to it and shows you:
 
