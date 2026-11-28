@@ -24,3 +24,4 @@ data/processed/*.sqlite
 .pytest_cache/
 data/processed/*.npz
 frontend/prototype/
+CLAUDE.md
