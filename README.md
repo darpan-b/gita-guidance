@@ -1,7 +1,5 @@
 # Gita Guidance
 
-*Created by Darpan Bhattacharya.*
-
 Describe a problem in your own words, for example *"I'm afraid my work will come to nothing"* or
 *"I can't stop worrying about what people think of me"*. Gita Guidance finds the verse of the
 Bhagavad Gita that speaks most directly to it and shows you:
@@ -185,4 +183,6 @@ Full details in [`data/SOURCES.md`](data/SOURCES.md).
 - **Third-party parts** keep their own licences: the fonts (SIL OFL, licence files in
   `frontend/web/fonts/`), the gita/gita dataset (Unlicense) and the search model (MIT).
 
-© 2026 Darpan Bhattacharya
+---
+
+Created by Darpan Bhattacharya.
