@@ -1,6 +1,8 @@
 # Gita Guidance
 
-Describe a problem in your own words, for example *"I failed an exam and feel like giving up"* or
+*Created by Darpan Bhattacharya.*
+
+Describe a problem in your own words, for example *"I'm afraid my work will come to nothing"* or
 *"I can't stop worrying about what people think of me"*. Gita Guidance finds the verse of the
 Bhagavad Gita that speaks most directly to it and shows you:
 
@@ -27,20 +29,68 @@ It is **not** a counsellor, a religious authority, or a replacement for professi
 app detects that someone may be in crisis, it shows helpline numbers before anything else. It also
 leaves out verses about death or war that could be misread in that moment.
 
-## How it works
+## Architecture
+
+Everything runs in one Python process on your machine: a small web server that serves both the
+API and the interface. The work splits into a **build step** (run once, during setup) and the
+**running app**.
 
 ```
-your question ─► safety check ──(crisis?)──► helplines first, sensitive verses excluded
-              └► search over ~3,600 short texts: real-life sample questions written for each verse
-                 + a summary of each verse (meaning-based search + keyword search)
-              └► best verse ─► scripture ─► guidance
+ BUILD STEP (once, during setup)
+ ───────────────────────────────
+  gita/gita dataset ──────┐                         ┌─► data/processed/gita.sqlite
+  (Sanskrit, translit,    │                         │   chapters, verses, translations,
+   recitation MP3s)       ├─► scripts/build_db.py ──┤   guidance, themes, sample questions
+  data/enrichment/*.json ─┘   (validates content)   │
+  (translations, guidance,                          └─► retrieval/index.py ──► data/processed/index.npz
+   themes, ~3,000 sample                                (embeds every sample     (~3,600 vectors)
+   questions)                                            question + verse summary
+                                                         with bge-base-en-v1.5)
+
+ RUNNING APP  (./uvw run gita-guidance, fully offline)
+ ─────────────────────────────────────────────────────
+  Browser (frontend/web: HTML/CSS/JS)
+     │  POST /api/ask {question}
+     ▼
+  FastAPI server (src/gita_guidance/api/app.py)
+     │
+     ├─► safety.py ── crisis wording? ──► helplines first; sensitive verses excluded from search
+     │
+     ├─► retrieval/search.py
+     │      embed question (bge-base, ONNX on CPU)
+     │      score = best cosine over a verse's texts
+     │            + small BM25 keyword bonus
+     │            + small bonus for core teachings
+     │      ──► best verse + up to 2 related verses
+     │      (top similarity < 0.62 ──► "may not be a close match" note)
+     │
+     └─► store.py (read-only SQLite) ──► scripture + guidance ──► JSON ──► browser
 ```
+
+**Components**
+
+| Part | Technology | Role |
+|---|---|---|
+| Interface | Plain HTML, CSS and JavaScript; bundled fonts | Ask box, answer page (scripture, then guidance), chapter browser, verse of the day, settings. No build step, no external requests. |
+| Server | FastAPI + Uvicorn | JSON API (`/api/ask`, `/api/verse/{ref}`, `/api/chapters`, `/api/daily`, `/api/audio/{ref}`) and static files. |
+| Search | fastembed (ONNX Runtime), BAAI/bge-base-en-v1.5 (quantised), BM25 | Matches a question to a verse in ~50 ms on CPU. |
+| Data | SQLite, built from JSON | All verse text, translations and guidance, read-only at runtime. |
+| Safety | Regular expressions + `data/helplines.json` | Detects crisis wording and changes what is shown. |
+| Environment | uv, project-local Python 3.12 (`./uvw`) | Keeps the interpreter, packages and cache inside the project folder. |
+
+**Design choices**
 
 - **No AI model writes anything while you use it.** All translations and guidance were written in
-  advance, one verse at a time, and checked by a validator. The Sanskrit always comes unchanged
-  from the source dataset.
-- The only model involved is a small search model (BAAI/bge-base-en-v1.5, ~210 MB). It matches
-  your question to the right verse and runs on an ordinary CPU in about 50 ms per question.
+  advance, one verse at a time, and checked by `build_db.py`. The checks catch clichéd phrasing,
+  citations that don't match the cited verses, and missing fields. The Sanskrit always comes
+  unchanged from the source dataset. Answers are therefore predictable and can be reviewed.
+- **Questions are matched to sample questions, not to the scripture itself.** Each verse has
+  several first-person sample questions (*"I get crushed when my work doesn't pay off"*), so everyday wording
+  lands on verses written in very different language.
+- **No reranker.** Three cross-encoder rerankers were tested. All of them lowered accuracy and
+  added 0.6–3.6 s per question.
+- **Offline by default.** `GITA_OFFLINE=1` (the default) stops the model library from ever
+  contacting the internet.
 
 ## Caveats: please read before relying on it
 
@@ -125,3 +175,14 @@ Corrections to translations and guidance are the most valuable contribution.
 - Search model: BAAI/bge-base-en-v1.5 (MIT).
 
 Full details in [`data/SOURCES.md`](data/SOURCES.md).
+
+## License
+
+- **Code** (everything outside `data/enrichment/` and `frontend/web/fonts/`): [MIT](LICENSE).
+- **Written content** in `data/enrichment/` (English translations, explanations, guidance, themes
+  and sample questions): [CC BY-SA 4.0](LICENSE-CONTENT). You can share and adapt it, including
+  commercially, if you credit the project and release your changes under the same licence.
+- **Third-party parts** keep their own licences: the fonts (SIL OFL, licence files in
+  `frontend/web/fonts/`), the gita/gita dataset (Unlicense) and the search model (MIT).
+
+© 2026 Darpan Bhattacharya

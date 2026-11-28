@@ -160,7 +160,7 @@ function supportPanel(s) {
 
 /* ---------------- views ---------------- */
 const EXAMPLES = [
-  "I'm anxious about my exam results",
+  "I'm afraid my work will come to nothing",
   "I can't let go of my anger",
   "I lost someone I love",
   "I don't know what to do with my life",

@@ -3,6 +3,7 @@ name = "gita-guidance"
 version = "0.1.0"
 description = "Offline Bhagavad Gita guidance: ask a question, receive the verse that speaks to it."
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "Darpan", email = "dbhattacharya170803@gmail.com" }
 ]
